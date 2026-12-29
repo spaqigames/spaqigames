@@ -21,5 +21,5 @@ I make funny, family-friendly games and apps for Android: fishing, wizards, frog
 
 ## 🚧 Coming soon
 
-Petalwing, Songbird Safari, Sketchbloom, Scorebloom, DateWake, and the **Quest** learning apps (times tables, spelling, U.S. history, chemistry, the human body, space, music reading and more).
+Petalwing, Songbird Safari, DrawLoft, Scorebloom, DateWake, and the **Quest** learning apps (times tables, spelling, U.S. history, chemistry, the human body, space, music reading and more).
 See them all at **[spaqigames.github.io](https://spaqigames.github.io)**, where you can also sign up to beta test.
